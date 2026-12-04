@@ -22,14 +22,8 @@ const config = {
   // Set the production url of your site here
   url: 'https://arpe-vision-documentation.netlify.app/',
   // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'aetperf', // Usually your GitHub org/user name.
-  projectName: 'arpe.vision-documentation', // Usually your repo name.
-  deploymentBranch: 'gh-pages',
   trailingSlash: false,
   onBrokenLinks: 'throw',
   markdown: {
@@ -84,8 +78,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/logo.png',
+      image: 'img/social-card.png',
       navbar: {
         title: 'Arpe.vision Docs',
         logo: {

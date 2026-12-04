@@ -40,7 +40,7 @@ export default function Home() {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      description="Documentation for the Arpe.vision Tableau dashboard and viz extensions: Sankey, Sunburst, Radar, Tree and more.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />
