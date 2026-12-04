@@ -37,6 +37,7 @@ Click the format extension button in the mark card to customize the Sunburst. Th
 | layers padding  | 1       | Number | Space between layers |
 | layers size     | none    | none, asc, desc |
 | percentage      | false   | true, false | Display percentages below the labels |
+| display values  | false   | true, false | Display the value of each arc inside the arc, formatted like the measure in the worksheet. Shown with the percentage when both are enabled. |
 | rotate labels   | false   | false, all, first |
 | font size       | 10      | Numbers |  |
 

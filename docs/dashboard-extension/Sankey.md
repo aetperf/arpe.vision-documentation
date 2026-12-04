@@ -37,6 +37,7 @@ Sankey customization is performed via the settings button. Three customization m
 | link percentage | none    | none, source, target, both |
 | column palette  | none    | palette names : tableau 10, tableau 20, colorblind, seattle grays, traffic light, miller stone, superfishel stone, nuriel stone, jewel bright, summer, winter, green-orange-teal, red-blue-brown, purple-pink-gray, hue circle  |
 | column percentage | false | true, false |
+| display values  | false   | true, false | Display the value of each node inside the node, formatted like the measure in the worksheet. Shown with the column percentage when both are enabled. |
 | column titles   | top     | none, top, bottom |
 | alignment       | justify | justify, left, right, center |
 | font size       | 10      | Numbers | The font size of column titles are always 4px larger than the selected font size. |
